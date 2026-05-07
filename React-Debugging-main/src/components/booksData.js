@@ -1,0 +1,7 @@
+const booksData = [
+  { id: 1, title: "Le Petit Prince", author: "Antoine de Saint-Exupéry" },
+  { id: 2, title: "L'Étranger", author: "Albert Camus" },
+  { id: 3, title: "Les Misérables", author: "Victor Hugo" },
+];
+
+export default booksData;
